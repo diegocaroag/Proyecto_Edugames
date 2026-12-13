@@ -1,0 +1,516 @@
+.logros-page {
+    min-height: 100vh;
+    background: #FFFDF7;
+    color: #1E293B;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Navbar superior */
+.logros-navbar {
+    background: #FFFFFF;
+    border-bottom: 1px solid #FDE68A;
+    padding: 0.85rem 1.5rem;
+}
+
+.logros-navbar-inner {
+    max-width: 1160px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.logros-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    text-decoration: none;
+}
+
+.logros-brand img {
+    height: 38px;
+    object-fit: contain;
+}
+
+.logros-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+}
+
+.logros-nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 0.9rem;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.88rem;
+    color: #334155;
+    background: #F8FAFC;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.logros-nav-link:hover {
+    background: #FEF3C7;
+    color: #0F172A;
+}
+
+.logros-nav-active {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    border-radius: 12px;
+    font-weight: 900;
+    font-size: 0.88rem;
+    color: #1E293B;
+    background: #FDE047;
+    border: 2px solid #F59E0B;
+}
+
+.logros-user-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    background: #FEF9C3;
+    border: 1.5px solid #FACC15;
+    font-weight: 900;
+    font-size: 0.86rem;
+    color: #1E293B;
+}
+
+.logros-user-chip img {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #FFFFFF;
+}
+
+/* Contenedor principal */
+.logros-main {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 1.4rem 1.25rem 2.5rem;
+}
+
+/* Banner principal */
+.logros-banner {
+    background: linear-gradient(90deg, #F59E0B 0%, #FBBF24 55%, #F97316 100%);
+    border-radius: 20px;
+    padding: 1.3rem 1.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    box-shadow: 0 6px 0 #D97706;
+    margin-bottom: 1.25rem;
+}
+
+.logros-banner h1 {
+    margin: 0;
+    font-size: 1.85rem;
+    font-weight: 900;
+    color: #1E1B4B;
+    line-height: 1.15;
+}
+
+.logros-banner p {
+    margin: 0.35rem 0 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #1E293B;
+}
+
+.logros-banner img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* Fila superior de KPIs */
+.logros-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 1.1rem;
+    margin-bottom: 1.25rem;
+}
+
+.logros-kpi-nivel,
+.logros-kpi-puntos {
+    background: #FFFBEB;
+    border: 2px solid #FACC15;
+    border-radius: 18px;
+    padding: 1rem 1.15rem;
+}
+
+.logros-kpi-nivel {
+    display: flex;
+    align-items: center;
+    gap: 0.95rem;
+}
+
+.logros-nivel-box {
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    background: #FACC15;
+    color: #1E293B;
+    font-size: 1.5rem;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.logros-kpi-title {
+    font-weight: 900;
+    font-size: 1.05rem;
+    color: #0F172A;
+}
+
+.logros-kpi-sub {
+    font-size: 0.84rem;
+    color: #475569;
+    font-weight: 600;
+}
+
+.logros-kpi-accent {
+    font-size: 0.8rem;
+    color: #0F172A;
+    font-weight: 800;
+    margin-top: 0.2rem;
+}
+
+.logros-puntos-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.55rem;
+}
+
+.logros-puntos-meta {
+    font-size: 0.82rem;
+    font-weight: 800;
+    color: #475569;
+}
+
+.logros-kpi-insignias {
+    background: #F5F3FF;
+    border: 2px solid #C4B5FD;
+    border-radius: 18px;
+    padding: 1rem 1.15rem;
+    display: flex;
+    align-items: center;
+    gap: 0.95rem;
+}
+
+.logros-insignias-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: #EDE9FE;
+    border: 1.5px solid #A78BFA;
+    color: #6D28D9;
+    font-size: 1.45rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Barras de progreso */
+.logros-bar-track {
+    height: 9px;
+    background: #E2E8F0;
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 0.35rem;
+}
+
+.logros-bar-track--lg {
+    height: 10px;
+    margin-bottom: 0.55rem;
+}
+
+.logros-bar-fill {
+    height: 100%;
+    background: #10B981;
+    border-radius: 999px;
+    transition: width 0.25s ease;
+}
+
+/* Secciones y tarjetas */
+.logros-two-col {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.15rem;
+    align-items: start;
+    margin-bottom: 1.25rem;
+}
+
+.logros-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+}
+
+.logros-card {
+    background: #FFFFFF;
+    border: 2px solid #FB923C;
+    border-radius: 20px;
+    padding: 1.15rem 1.25rem;
+}
+
+.logros-card--amber {
+    border-color: #FBBF24;
+}
+
+.logros-card h2 {
+    margin: 0;
+    font-size: 1.12rem;
+    font-weight: 900;
+    color: #0F172A;
+}
+
+.logros-card-desc {
+    margin: 0.2rem 0 0.9rem;
+    font-size: 0.82rem;
+    color: #64748B;
+    font-weight: 600;
+}
+
+.logros-items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.logros-row-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+}
+
+.logros-row-label {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    font-weight: 800;
+    font-size: 0.9rem;
+}
+
+.logros-subject-badge {
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 900;
+    flex-shrink: 0;
+}
+
+.logros-row-pct {
+    font-weight: 900;
+    font-size: 0.9rem;
+    color: #0F172A;
+}
+
+.logros-row-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 0.78rem;
+}
+
+.logros-row-detail {
+    color: #64748B;
+    font-weight: 600;
+}
+
+.logros-row-status {
+    font-weight: 800;
+}
+
+/* Colección de insignias */
+.logros-coleccion-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.9rem;
+    flex-wrap: wrap;
+}
+
+.logros-coleccion-pill {
+    background: #EFF6FF;
+    color: #1D4ED8;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 800;
+}
+
+.logros-badges-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.65rem;
+}
+
+.logros-badge-card {
+    border-radius: 16px;
+    padding: 0.85rem 0.5rem;
+    text-align: center;
+}
+
+.logros-badge-emoji {
+    font-size: 1.75rem;
+    line-height: 1.2;
+    margin-bottom: 0.35rem;
+}
+
+.logros-badge-name {
+    font-size: 0.8rem;
+    font-weight: 900;
+    color: #0F172A;
+}
+
+/* Tarjeta práctica y botones */
+.logros-practice-copy {
+    margin: 0.35rem 0 1rem;
+    font-size: 0.84rem;
+    color: #475569;
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+.logros-btn-group {
+    display: flex;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+}
+
+.logros-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #1D4ED8;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.85rem;
+    padding: 0.6rem 1rem;
+    border-radius: 12px;
+}
+
+.logros-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #1E40AF;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.85rem;
+    padding: 0.6rem 1rem;
+    border-radius: 12px;
+}
+
+/* Actividades ya hechas e historial de puntaje */
+.logros-list-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    margin-top: 0.85rem;
+}
+
+.logros-activity-item {
+    background: #FFFDF7;
+    border: 1.5px solid #FDE68A;
+    border-radius: 14px;
+    padding: 0.75rem 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.logros-history-item {
+    background: #F8FAFC;
+    border: 1.5px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 0.75rem 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.logros-item-title {
+    font-weight: 900;
+    font-size: 0.9rem;
+    color: #0F172A;
+}
+
+.logros-item-sub {
+    font-size: 0.78rem;
+    color: #64748B;
+    font-weight: 600;
+}
+
+.logros-item-right {
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.logros-pts-positive {
+    font-weight: 900;
+    font-size: 0.88rem;
+    color: #059669;
+}
+
+.logros-item-pct {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #475569;
+}
+
+.logros-delta-chip {
+    background: #DCFCE7;
+    color: #166534;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 900;
+    display: inline-block;
+}
+
+.logros-total-sub {
+    font-size: 0.74rem;
+    color: #475569;
+    font-weight: 800;
+    margin-top: 0.2rem;
+}
+
+.logros-footer {
+    margin-top: 1.3rem;
+    font-size: 0.78rem;
+    color: #64748B;
+    font-weight: 600;
+}

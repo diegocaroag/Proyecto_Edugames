@@ -1,0 +1,412 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.docente-page {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #F0FDFA;
+    color: #0F172A;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar superior */
+.docente-navbar {
+    background: #FFFFFF;
+    padding: 0.7rem 3.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border-bottom: 1.5px solid #CCFBF1;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 30;
+}
+
+.docente-brand {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.docente-brand img {
+    height: 42px;
+    width: auto;
+    object-fit: contain;
+}
+
+.docente-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    flex-wrap: wrap;
+}
+
+.docente-nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.46rem 0.95rem;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #334155;
+    text-decoration: none;
+    border: 1.5px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.docente-nav-icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.docente-nav-link:hover {
+    background: #F0FDFA;
+    color: #0F766E;
+}
+
+.docente-nav-link.active {
+    background: #CCFBF1;
+    color: #0F766E;
+    border-color: #0D9488;
+}
+
+/* Menú desplegable del docente */
+.docente-profile-menu {
+    position: relative;
+}
+
+.docente-user-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: #F0FDFA;
+    border: 1.5px solid #5EEAD4;
+    color: #115E59;
+    padding: 0.42rem 0.95rem;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.docente-user-chip:hover {
+    background: #CCFBF1;
+    border-color: #0D9488;
+}
+
+.docente-dropdown {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 0.45rem);
+    min-width: 195px;
+    background: #FFFFFF;
+    border: 1.5px solid #99F6E4;
+    border-radius: 14px;
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+    padding: 0.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    z-index: 50;
+}
+
+.docente-dropdown-item {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    padding: 0.55rem 0.75rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #1E293B;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.docente-dropdown-item:hover {
+    background: #F0FDFA;
+    color: #0F766E;
+}
+
+.docente-dropdown-item.danger {
+    color: #DC2626;
+}
+
+.docente-dropdown-item.danger:hover {
+    background: #FEF2F2;
+    color: #B91C1C;
+}
+
+/* Contenedor principal */
+.docente-container {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Banner principal */
+.docente-hero {
+    background: linear-gradient(135deg, #0D9488 0%, #0891B2 58%, #0284C7 100%);
+    border-radius: 24px;
+    padding: 1.75rem 2rem;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    box-shadow: 0 14px 30px rgba(13, 148, 136, 0.2);
+}
+
+.docente-hero-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #FFFFFF;
+    color: #0F766E;
+    font-size: 0.78rem;
+    font-weight: 800;
+    padding: 0.3rem 0.85rem;
+    border-radius: 999px;
+    margin-bottom: 0.75rem;
+}
+
+.docente-hero h1 {
+    font-size: 1.75rem;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 0.45rem;
+}
+
+.docente-hero p {
+    font-size: 0.92rem;
+    color: rgba(255, 255, 255, 0.94);
+    max-width: 560px;
+}
+
+.docente-hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+.btn-docente-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #FFFFFF;
+    color: #0F766E;
+    font-weight: 800;
+    font-size: 0.88rem;
+    padding: 0.68rem 1.2rem;
+    border-radius: 12px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.btn-docente-primary:hover {
+    background: #F0FDFA;
+    transform: translateY(-1px);
+}
+
+.btn-docente-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: rgba(255, 255, 255, 0.16);
+    color: #FFFFFF;
+    border: 1.5px solid rgba(255, 255, 255, 0.45);
+    font-weight: 800;
+    font-size: 0.88rem;
+    padding: 0.65rem 1.15rem;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.btn-docente-secondary:hover {
+    background: rgba(255, 255, 255, 0.26);
+}
+
+/* Tarjetas KPI */
+.docente-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.1rem;
+}
+
+.docente-kpi-card {
+    background: #FFFFFF;
+    border: 2px solid #0D9488;
+    border-radius: 20px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 8px 20px rgba(13, 148, 136, 0.07);
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.docente-kpi-label {
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #475569;
+}
+
+.docente-kpi-value {
+    font-size: 1.75rem;
+    font-weight: 900;
+    color: #0F766E;
+    line-height: 1.1;
+}
+
+.docente-kpi-sub {
+    font-size: 0.78rem;
+    color: #64748B;
+    font-weight: 600;
+}
+
+/* Grid inferior en 2 columnas */
+.docente-grid {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 1.35rem;
+    align-items: start;
+}
+
+.docente-card {
+    background: #FFFFFF;
+    border: 2px solid #0D9488;
+    border-radius: 22px;
+    padding: 1.35rem 1.5rem;
+    box-shadow: 0 8px 20px rgba(13, 148, 136, 0.07);
+}
+
+.docente-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.docente-card-header h2 {
+    font-size: 1.1rem;
+    font-weight: 900;
+    color: #0F172A;
+}
+
+.docente-link-sm {
+    font-size: 0.82rem;
+    font-weight: 800;
+    color: #0F766E;
+    text-decoration: none;
+}
+
+.docente-link-sm:hover {
+    text-decoration: underline;
+}
+
+/* Lista de actividades */
+.docente-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.docente-item {
+    border: 1.5px solid #CCFBF1;
+    background: #F8FFFE;
+    border-radius: 14px;
+    padding: 0.85rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.85rem;
+}
+
+.docente-item-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    color: #0F172A;
+}
+
+.docente-item-meta {
+    font-size: 0.78rem;
+    color: #64748B;
+    margin-top: 0.15rem;
+}
+
+.docente-badge {
+    display: inline-block;
+    padding: 0.24rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 800;
+    background: #CCFBF1;
+    color: #0F766E;
+    white-space: nowrap;
+}
+
+.docente-badge-warn {
+    background: #FEF3C7;
+    color: #B45309;
+}
+
+.docente-empty {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    color: #64748B;
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+@media (max-width: 960px) {
+    .docente-kpis {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .docente-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .docente-hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 560px) {
+    .docente-container {
+        padding: 1rem;
+    }
+
+    .docente-kpis {
+        grid-template-columns: 1fr;
+    }
+
+    .docente-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

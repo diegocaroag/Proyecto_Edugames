@@ -1,0 +1,440 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: #FFF8EE;
+    color: #1E2538;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Navbar superior */
+.navbar {
+    background: #FFFFFF;
+    padding: 0.75rem 3.5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #F1E8DC;
+}
+
+.brand-link {
+    display: inline-flex;
+    align-items: center;
+}
+
+.brand-logo {
+    height: 46px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+.nav-login {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.55rem 1.25rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: #1E3A8A;
+    background: #EFF6FF;
+    border: 1.5px solid #BFDBFE;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.nav-login:hover {
+    background: #DBEAFE;
+    transform: translateY(-1px);
+}
+
+.nav-register {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.58rem 1.35rem;
+    border-radius: 999px;
+    font-weight: 800;
+    font-size: 0.92rem;
+    color: #FFFFFF;
+    background: #F97316;
+    border: 1.5px solid #1E2538;
+    box-shadow: 0 3px 0 #1E2538;
+    transition: transform 0.15s ease;
+}
+
+.nav-register:hover {
+    transform: translateY(-1px);
+}
+
+/* Contenedor principal */
+.page-wrapper {
+    max-width: 1380px;
+    margin: 1.4rem auto 2.5rem;
+    padding: 0 2rem;
+}
+
+/* Fila superior: Hero izquierda + Panel derecho */
+.top-grid {
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    gap: 1.6rem;
+    align-items: stretch;
+    margin-bottom: 1.8rem;
+}
+
+/* Banner principal morado/azul */
+.hero-card {
+    background: linear-gradient(135deg, #4338CA 0%, #5B6BF9 55%, #6366F1 100%);
+    border-radius: 26px;
+    padding: 2.2rem 2.5rem;
+    color: #FFFFFF;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 12px 28px rgba(79, 70, 229, 0.22);
+}
+
+.rocket-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.85rem;
+}
+
+.rocket-img {
+    height: 115px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.hero-badge {
+    background: #FDE047;
+    color: #1E2538;
+    font-weight: 800;
+    font-size: 0.85rem;
+    padding: 0.35rem 1rem;
+    border-radius: 999px;
+    border: 2px solid #1E2538;
+    margin-bottom: 0.9rem;
+}
+
+.hero-card h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 0.75rem;
+}
+
+.hero-card p {
+    font-size: 1.05rem;
+    max-width: 540px;
+    opacity: 0.96;
+    margin-bottom: 1.5rem;
+}
+
+.hero-cta {
+    background: #F97316;
+    color: #FFFFFF;
+    font-weight: 800;
+    font-size: 1rem;
+    padding: 0.85rem 2.2rem;
+    border-radius: 14px;
+    border: 2px solid #1E2538;
+    box-shadow: 0 4px 0 #1E2538;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    transition: transform 0.15s ease;
+}
+
+.hero-cta:hover {
+    transform: translateY(-2px);
+}
+
+/* Panel lateral derecho */
+.side-panel {
+    background: #FFFFFF;
+    border: 2px solid #F97316;
+    border-radius: 24px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.9rem;
+}
+
+.side-highlight {
+    background: #FEF3C7;
+    border: 2px solid #F59E0B;
+    border-radius: 18px;
+    padding: 1rem;
+}
+
+.side-top-row {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 0.7rem;
+}
+
+.eg-avatar {
+    height: 36px;
+    width: auto;
+    max-width: 76px;
+    border-radius: 10px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+.insignias-pill {
+    background: #FFFBEB;
+    border: 1.5px solid #FBBF24;
+    color: #B45309;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+}
+
+.side-highlight h2 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin-bottom: 0.25rem;
+}
+
+.side-highlight p {
+    font-size: 0.9rem;
+    color: #475569;
+    margin-bottom: 0.8rem;
+}
+
+.side-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.chip-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.chip-orange {
+    background: #FFEDD5;
+    color: #EA580C;
+    border: 1.5px solid #FDBA74;
+    font-weight: 700;
+    font-size: 0.84rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+}
+
+.chip-blue {
+    background: #EFF6FF;
+    color: #1D4ED8;
+    border: 1.5px solid #93C5FD;
+    font-weight: 700;
+    font-size: 0.84rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+}
+
+.mini-tiles {
+    display: flex;
+    gap: 0.65rem;
+}
+
+.mini-tile {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    border: 2px solid #1E2538;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1rem;
+}
+
+.tile-yellow {
+    background: #FACC15;
+    color: #1E2538;
+}
+
+.tile-orange {
+    background: #F97316;
+    color: #FFFFFF;
+}
+
+.tile-purple {
+    background: #8B5CF6;
+    color: #FFFFFF;
+}
+
+/* Sección inferior: Explora tus actividades */
+.activities-section {
+    background: #FFFDF9;
+    border: 2px solid #F97316;
+    border-radius: 24px;
+    padding: 1.2rem 1.4rem 1.5rem;
+}
+
+.activities-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.activities-header h2 {
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+.categories-count {
+    background: #EEF2FF;
+    color: #3730A3;
+    border: 1.5px solid #A5B4FC;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 0.3rem 0.85rem;
+    border-radius: 999px;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.1rem;
+}
+
+.cat-card {
+    background: #FFFFFF;
+    border-radius: 18px;
+    padding: 1rem;
+    border: 2px solid #F97316;
+    transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.cat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(30, 37, 56, 0.08);
+}
+
+.cat-card.purple-border {
+    border-color: #8B5CF6;
+}
+
+.cat-card.green-border {
+    border-color: #10B981;
+}
+
+.cat-top {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.85rem;
+}
+
+.cat-badge {
+    width: 40px;
+    height: 40px;
+    border-radius: 11px;
+    border: 1.5px solid #1E2538;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.cat-blue {
+    background: #2563EB;
+    color: #FFFFFF;
+}
+
+.cat-orange {
+    background: #F97316;
+    color: #FFFFFF;
+}
+
+.cat-green {
+    background: #10B981;
+    color: #FFFFFF;
+}
+
+.cat-purple {
+    background: #8B5CF6;
+    color: #FFFFFF;
+}
+
+.play-pill {
+    flex: 1;
+    text-align: center;
+    background: #EFF6FF;
+    border: 1.5px solid #BFDBFE;
+    color: #1E40AF;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 0.35rem 0.6rem;
+    border-radius: 999px;
+}
+
+.cat-card h3 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin-bottom: 0.2rem;
+}
+
+.cat-card p {
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+@media (max-width: 1024px) {
+    .top-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-card h1 {
+        font-size: 2.1rem;
+    }
+
+    .nav-login,
+    .nav-register {
+        padding: 0.48rem 0.9rem;
+        font-size: 0.82rem;
+    }
+}
